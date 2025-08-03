@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. John Smith",
+    "specialization": "Cardiologist",
+    "image": "https://via.placeholder.com/150",
+    "availabilityStatus": "Available Today",
+    "bio": "Experienced cardiologist with 10 years of practice.",
+    "schedule": [
+      { "date": "2025-08-01", "times": ["09:00", "11:00", "14:00"] },
+      { "date": "2025-08-02", "times": ["10:00", "12:00"] }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dr. Emily Johnson",
+    "specialization": "Pediatrician",
+    "image": "https://via.placeholder.com/150",
+    "availabilityStatus": "Fully Booked",
+    "bio": "Specializes in pediatric care with a focus on child wellness.",
+    "schedule": [
+      { "date": "2025-08-01", "times": [] },
+      { "date": "2025-08-02", "times": ["15:00"] }
+    ]
+  }
+]
